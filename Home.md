@@ -1,2 +1,2 @@
 ## ScreentShot
-![permission](./whaleTv/0.png)
+![permission](https://github.com/zladnrms/WhaleTv/blob/master/0.png =100x20)
